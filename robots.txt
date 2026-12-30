@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://swiftdretally.github.io/path-of-exile-2-loot-filter-manager/sitemap.xml

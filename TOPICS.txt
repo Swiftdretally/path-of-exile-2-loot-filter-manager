@@ -1,0 +1,16 @@
+path-of-exile-2-loot-filter-manager
+path-of-exile-2-loot-filter
+loot-filter
+path-of-exile
+exile-2-loot
+quest-checklist
+farm-tracker
+guild-notes
+route-planner
+saved-profiles
+quick-restore
+path-of-exile-2
+path-of-exile-2-windows
+path-of-exile-2-tool
+path-of-exile-2-save-editor
+path-of-exile-2-config-editor
